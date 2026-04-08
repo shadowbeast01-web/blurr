@@ -61,7 +61,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Voice &amp; Speech"
+                android:text="Голос и речь"
                 android:textColor="@color/white"
                 android:textSize="18sp"
                 android:fontFamily="@font/playfair_display"
@@ -101,7 +101,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:text="Show Agent Thoughts"
+                android:text="Показывать мысли агента"
                 android:textColor="@color/white"
                 android:textSize="16sp"
                 android:fontFamily="@font/oxanium"
@@ -112,7 +112,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Display the agent's internal reasoning process on screen."
+                android:text="Отображать внутренний процесс рассуждений агента на экране."
                 android:textColor="#888888"
                 android:textSize="12sp" />
             <TextView
@@ -143,7 +143,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Enable 'Hey Panda!'"
+                android:text="Включить «Эй, Панда!»"
                 android:textColor="@color/white"
                 android:textSize="18sp"
                 android:fontFamily="@font/playfair_display"
@@ -178,7 +178,7 @@
 
                 android:layout_marginTop="12dp"
                 android:background="@drawable/edit_text_border"
-                android:hint="Paste your key here"
+                android:hint="Вставьте ваш ключ здесь"
 
                 android:inputType="text"
                 android:padding="12dp"
@@ -214,7 +214,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Profile"
+                android:text="Профиль"
                 android:textColor="@color/white"
                 android:textSize="18sp"
                 android:fontFamily="@font/playfair_display"
@@ -228,7 +228,7 @@
                 android:fontFamily="@font/oxanium"
                 android:enabled="false"
                 android:background="@drawable/rounded_background"
-                android:hint="Your name"
+                android:hint="Ваше имя"
                 android:inputType="textPersonName"
                 android:padding="12dp"
                 android:textColor="#CECECE"
@@ -240,7 +240,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
                 android:background="@drawable/rounded_background"
-                android:hint="Your email"
+                android:hint="Ваш email"
                 android:inputType="textEmailAddress"
                 android:padding="12dp"
                 android:enabled="false"

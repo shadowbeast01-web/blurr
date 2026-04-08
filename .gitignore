@@ -1,24 +1,33 @@
-.idea/
-.gradle/
-*.iml
-.DS_Store
-local.properties
-/build/
-/app/build/
-/app/release/
-/app/debug/
-/captures/
-.externalNativeBuild/
-.cxx/
+```
+# Android build artifacts
 *.apk
-*.aab
-*.log
-*.tmp
-*.temp
-app/build.gradle.kts.bak
-app/google-services.json
+*.aar
+*.so
+*.dex
 
-# Kotlin/Java build artifacts
-*.class
-*.kotlin_module
-META-INF/
+# Android dependency directories
+.gradle/
+build/
+app/build/
+
+# Android IDE files
+.idea/
+*.iml
+*.iws
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+```
