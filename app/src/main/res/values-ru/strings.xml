@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">panda</string>
+    <string name="input_the_task">Введите задачу</string>
+    <string name="perform_task">Выполнить задачу</string>
+    <string name="content_filtering">Фильтрация контента</string>
+    <string name="write_things_you_want_to_avoid">Напишите то, чего вы хотите избежать</string>
+    <string name="accessibility_service_label">Служба специальных возможностей Panda</string>
+    <string name="accessibility_service_description">ИИ-ассистент Panda использует службы специальных возможностей для предоставления управления устройством с помощью голоса. Это позволяет управлять телефоном без помощи рук через команды на основе ИИ, делая технологии более доступными. Служба читает содержимое экрана и выполняет действия только по вашей активной просьбе.</string>
+    <string name="view_source_code_on_github">⭐ Посмотреть код на Github</string>
+    <string name="hello_sir">Привет, это Панда</string>
+    <string name="assistant_at_nyour_command">Ассистент к\nвашим услугам</string>
+    <string name="grant_accessibility_permission">Предоставить разрешение на специальные возможности</string>
+    <string name="permission_not_granted">Разрешение: не предоставлено</string>
+    <string name="service_status_stopped">Статус службы: остановлена</string>
+    <string name="wake_word_help_link"><u>Ключевое слово не инициализируется? Откройте меня!</u></string>
+    <string name="notifications_permission_title">Уведомления</string>
+    <string name="notifications_permission_desc">Разрешите Panda отправлять вам уведомления о важных обновлениях или сообщениях.</string>
+    <string name="default_assistant_role_title">Установить как помощника по умолчанию</string>
+    <string name="default_assistant_role_desc">Это позволяет активировать Panda, удерживая кнопку «Домой» или используя голосовую команду, даже когда приложение закрыто.</string>
+    <string name="grant_permission_button">Предоставить разрешение</string>
+    <string name="finish_onboarding_button">Завершить настройку</string>
+    <string name="vision_mode">Режим зрения:</string>
+    <string name="xml_mode">Режим XML</string>
+    <string name="screenshot_mode">Режим скриншотов</string>
+    <string name="xml_mode_description">Использует данные структуры пользовательского интерфейса (быстрее, меньше ресурсов)</string>
+    <string name="screenshot_mode_description">Использует фактические скриншоты (более точно, больше ресурсов)</string>
+    <string name="voice_input">Голосовая команда</string>
+    <string name="hold_to_speak">Удерживайте для произнесения команды</string>
+    <string name="shortcut_wake_up_short">Разбудить Pandа</string>
+    <string name="shortcut_wake_up_long">Начать новый разговор с Panda</string>
+    <string name="listening">Слушаю…</string>
+    <string name="speech_error">Ошибка распознавания речи</string>
+    <string name="no_speech_detected">Речь не обнаружена</string>
+    <string name="input_box_hint">+ Спросить Panda</string>
+    <string name="speech_permission_required">Для голосового ввода требуется разрешение на использование микрофона</string>
+    <string name="processing_voice_command">Обработка голосовой команды…</string>
+    <string name="performing_task">Я выполню задачу: %s</string>
+    <string name="starting_agent_task">Запуск задачи агента для: %s</string>
+    <string name="clarification_needed">Требуется уточнение</string>
+    <string name="dialogue_cancelled">Диалог отменён</string>
+    <string name="submit_answer">Отправить ответ</string>
+    <string name="accessibility_permission_details">
+    "&lt;b&gt;🤖 Почему Panda нужны службы специальных возможностей:&lt;/b&gt;\n"
+    "Panda — это ИИ-ассистент, который помогает управлять телефоном с помощью голосовых команд. Для этого требуются разрешения на специальные возможности, чтобы понимать устройство и взаимодействовать с ним.\n\n"
+    "&lt;b&gt;📱 Что позволяет это разрешение:&lt;/b&gt;\n"
+    "&lt;b&gt;• Чтение содержимого экрана:&lt;/b&gt; Panda может видеть и анализировать то, что в данный момент отображается на вашем экране, чтобы понять контекст и предоставить соответствующую помощь.\n\n"
+    "&lt;b&gt;• Выполнение действий:&lt;/b&gt; Выполняйте жесты касания, нажатия, пролистывания и навигацию (Назад, Домой, Недавние приложения) от вашего имени на основе ваших голосовых команд.\n\n"
+    "&lt;b&gt;• Взаимодействие с приложениями:&lt;/b&gt; Открывайте приложения, заполняйте формы, прокручивайте контент и перемещайтесь между различными экранами по запросу.\n\n"
+    "&lt;b&gt;🔒 Конфиденциальность и защита данных:&lt;/b&gt;\n"
+    "• Вся обработка происходит через Gemini API\n"
+    "• Личные данные не собираются, но отправляются в Google Gemini\n"
+    "• Содержимое экрана доступно только при активном использовании Panda, в противном случае Panda не получает доступ к содержимому экрана\n"
+    "• Мы внедряем меры защиты конфиденциальной информации, но Panda всё ещё может ошибаться\n\n"
+    "&lt;b&gt;♿ Преимущества специальных возможностей:&lt;/b&gt;\n"
+    "Эта служба обеспечивает управление устройством без помощи рук, делая смартфоны более доступными для пользователей с ограниченными возможностями, нарушениями зрения или ограничениями подвижности.\n\n"
+    "&lt;b&gt;Продолжая, вы понимаете и соглашаетесь с тем, что Panda использует службы специальных возможностей для автоматизации устройства на базе ИИ.&lt;/b&gt;"
+    </string>
+    <string name="app_list_permission_title">Управление приложениями</string>
+    <string name="app_list_permission_desc">Позволяет Panda видеть установленные у вас приложения. Благодаря этому Panda может открывать приложения для вас напрямую и мгновенно (например, «Открыть YouTube»), вместо того чтобы полагаться на более медленные методы поиска на экране. Это делает процесс намного быстрее и надёжнее.</string>
+    <string name="cancel">Отмена</string>
+    <string name="type_answer_here">Введите ваш ответ здесь…</string>
+    <string name="or_use_voice_input">Или используйте голосовой ввод</string>
+    <string name="enable_wake_word">Включить ключевое слово</string>
+    <string name="wake_word_engine">Движок ключевого слова</string>
+    <string name="stt_engine">Движок STT</string>
+    <string name="porcupine_engine">Если слишком большой спрос, наша служба ключевого слова может быть недоступна, в этом случае мы добавим кнопку в левом нижнем углу, и вы сможете использовать её для активации Panda</string>
+    <string name="select_wake_word_engine">Выбрать движок ключевого слова</string>
+    <string name="wake_word_enabled">Ключевое слово включено с %s</string>
+    <string name="wake_word_disabled">Отключить ключевое слово</string>
+    <string name="porcupine_access_key_required">Требуется ключ доступа Porcupine</string>
+    <string name="settings">Настройки</string>
+    <string name="back">Назад</string>
+    <string name="tts_voice_settings">Настройки голоса TTS</string>
+    <string name="select_default_tts_voice">Выберите предпочитаемый голос по умолчанию для синтеза речи</string>
+    <string name="standard_male_voice">Стандартный мужской голос</string>
+    <string name="standard_male_description">Чёткий профессиональный мужской голос</string>
+    <string name="standard_female_voice">Стандартный женский голос</string>
+    <string name="standard_female_description">Чёткий профессиональный женский голос</string>
+    <string name="neural_male_voice">Нейронный мужской голос</string>
+    <string name="neural_male_description">Естественно звучащий мужской голос с нейронной технологией</string>
+    <string name="neural_female_voice">Нейронный женский голос</string>
+    <string name="neural_female_description">Естественно звучащий женский голос с нейронной технологией</string>
+    <string name="studio_male_voice">Студийный мужской голос</string>
+    <string name="studio_male_description">Мужской голос высокого качества</string>
+    <string name="test_selected_voice">Тестировать выбранный голос</string>
+    <string name="save_settings">Сохранить настройки</string>
+    <string name="settings_saved">Настройки успешно сохранены</string>
+    <string name="testing_voice">Тестирование голоса…</string>
+    <string name="why_permissions_needed"><u>Зачем нужны эти разрешения?</u></string>
+    <string name="permissions_explained_title">Разрешения объяснены</string>
+    <string name="accessibility_permission_title">Служба специальных возможностей</string>
+    <string name="accessibility_permission_desc">🤖 Включите ИИ Panda для управления телефоном с помощью голосовых команд. Это разрешение позволяет читать содержимое экрана и выполнять действия для автоматизации устройства без помощи рук и улучшения доступности.</string>
+    <string name="microphone_permission_title">Микрофон</string>
+    <string name="microphone_permission_desc">Микрофон необходим для функций голосовой команды и ключевого слова. Он позволяет отдавать инструкции Panda, говоря.</string>
+    <string name="overlay_permission_title">Отображение поверх других приложений</string>
+    <string name="overlay_permission_desc">Это разрешение используется для отображения визуальной обратной связи, такой как вопросы от Panda, субтитры и анимация голосовой волны, поверх других приложений, пока Panda работает.</string>
+    <string name="default_assistant_permission_title">Помощник по умолчанию</string>
+    <string name="grant_default_assistant_permission_button">Установить как помощника по умолчанию</string>
+    <string name="at_the_end_of_a_conversation_panda_s_ai_powered_by_google_s_gemini_model_analyzes_the_dialogue_to_identify_lasting_facts_it_s_trained_to_ignore_fleeting_or_unimportant_details_for_example_if_you_say_remind_me_to_call_my_brother_ankit_tomorrow_the_ai_might_create_a_memory_like_the_user_s_brother_is_named_ankit">В конце разговора ИИ Panda (на базе модели Google Gemini) анализирует диалог, чтобы выявить устойчивые факты. Он обучен игнорировать мимолётные или неважные детали. Например, если вы скажете: «Напомни мне позвонить моему брату Анкиту завтра», ИИ может создать запись: «Брата пользователя зовут Анкит».</string>
+    <string name="once_a_memory_is_created_e_g_the_user_lives_in_ghaziabad_it_is_stored_in_a_secure_private_database_directly_on_your_phone_this_database_is_part_of_the_panda_app_s_internal_storage_and_is_not_accessible_by_other_apps">Как только запись создана (например, «Пользователь живёт в Газиабаде»), она сохраняется в защищённой приватной базе данных прямо на вашем телефоне. Эта база данных является частью внутреннего хранилища приложения Panda и недоступна другим приложениям.</string>
+    <string name="accessibility_permission_full_desc">🤖 Panda — это ИИ-ассистент, которому нужны службы специальных возможностей для управления телефоном с помощью голосовых команд.\n\nЭто разрешение позволяет Panda:\n\n• Читать содержимое экрана для понимания контекста\n• Выполнять касания, пролистывания и навигацию\n• Автоматизировать задачи во всех приложениях\n\n🔒 Ваша конфиденциальность регулируется правилами Google Privacy Rule для Gemini API — ваше приложение вызывает Gemini API для понимания следующего действия.</string>
+
+    <string name="accessibility_consent_title">🤖 Требуются службы специальных возможностей</string>
+    <string name="accessibility_consent_message">Panda требует службы специальных возможностей для функционирования в качестве вашего ИИ-ассистента.\n\nЭто обеспечивает автоматизацию устройства с голосовым управлением для работы без помощи рук и улучшения доступности.\n\n🔒 Вся обработка данных происходит локально на вашем устройстве для максимальной конфиденциальности.</string>
+    <string name="accept">Принять</string>
+    <string name="decline">Отклонить</string>
+
+    
+    <!-- Battery optimization help -->
+    <string name="panda_not_working"><u>Panda не работает на вашем телефоне?</u></string>
+    <string name="battery_optimization_title">Проблемы оптимизации батареи</string>
+    <string name="battery_optimization_message">Если Panda работает неправильно, это может быть связано с интенсивной оптимизацией батареи производителем вашего устройства.\n\nПроизводители, такие как Samsung, Huawei, OnePlus, Xiaomi и другие, часто добавляют агрессивную оптимизацию батареи, которая может нарушить функциональность Panda.\n\nЧтобы исправить это, вам нужно отключить оптимизацию батареи специально для Panda в настройках вашего устройства.</string>
+    <string name="learn_how">Узнать как</string>
+    <string name="get_your_free_picovoice_api_key_you_can_paste_it_here">Получите бесплатный ключ Picovoice API, вы можете вставить его сюда.</string>
+
+    <string name="microphone_permission_not_granted">Разрешение на использование микрофона не предоставлено</string>
+    <string name="accessibility_permission_needed_for_task">Эй, разрешение на специальные возможности необходимо для выполнения любой задачи. Я знаю, у вас могут возникнуть сомнения по поводу предоставления этого разрешения мне, но мой код открыт, так что вы всегда можете проверить его, если у вас есть сомнения.</string>
+    <string name="get_your_free_accesskey_from_the_picovoice_console"><u>Получите бесплатный ключ доступа из консоли Picovoice</u></string>
+    <string name="triggers_not_working_for_you"><u>Триггеры не работают для вас?</u></string>
+    <string name="sign_out">Выйти</string>
+    <string name="view_task_logs">Просмотреть логи прошлых задач</string>
+</resources>

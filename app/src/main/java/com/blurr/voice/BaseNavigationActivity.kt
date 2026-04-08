@@ -12,7 +12,7 @@ abstract class BaseNavigationActivity : AppCompatActivity() {
     protected abstract fun getCurrentNavItem(): NavItem
 
     enum class NavItem {
-        HOME, TRIGGERS, MOMENTS, UPGRADE, SETTINGS
+        HOME, TRIGGERS, MOMENTS, SETTINGS
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

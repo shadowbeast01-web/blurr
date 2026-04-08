@@ -69,12 +69,12 @@ class SettingsActivity : BaseNavigationActivity() {
         // Initialize permission launcher first
         requestPermissionLauncher = registerForActivityResult(ActivityResultContracts.RequestPermission()) { isGranted: Boolean ->
             if (isGranted) {
-                Toast.makeText(this, "Permission granted!", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, "Разрешение предоставлено!", Toast.LENGTH_SHORT).show()
                 // The manager will handle the service start after permission is granted.
                 wakeWordManager.handleWakeWordButtonClick(wakeWordButton)
                 updateWakeWordButtonState()
             } else {
-                Toast.makeText(this, "Permission denied.", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, "В разрешении отказано.", Toast.LENGTH_SHORT).show()
             }
         }
 
@@ -155,7 +155,7 @@ class SettingsActivity : BaseNavigationActivity() {
             val userKey = editWakeWordKey.text.toString().trim()
             if (userKey.isNotEmpty()) {
                 keyManager.saveUserProvidedKey(userKey)
-                Toast.makeText(this, "Wake word key saved.", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, "Ключ ключевого слова сохранён.", Toast.LENGTH_SHORT).show()
             }
             
             // Step 2: Check if we have a key (either just saved or previously saved)
@@ -179,7 +179,7 @@ class SettingsActivity : BaseNavigationActivity() {
                 startActivity(intent)
             } catch (e: Exception) {
                 // This might happen if the device has no web browser
-                Toast.makeText(this, "Could not open link. No browser found.", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, "Не удалось открыть ссылку. Браузер не найден.", Toast.LENGTH_SHORT).show()
                 Log.e("SettingsActivity", "Failed to open Picovoice link", e)
             }
         }
@@ -239,7 +239,7 @@ class SettingsActivity : BaseNavigationActivity() {
             } catch (e: Exception) {
                 if (e !is CancellationException) {
                     Log.e("SettingsActivity", "Error playing voice sample", e)
-                    Toast.makeText(this@SettingsActivity, "Error playing voice", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(this@SettingsActivity, "Ошибка воспроизведения голоса", Toast.LENGTH_SHORT).show()
                 }
             }
         }
@@ -288,14 +288,14 @@ class SettingsActivity : BaseNavigationActivity() {
 
     private fun saveSelectedVoice(voice: TTSVoice) {
         VoicePreferenceManager.saveSelectedVoice(this, voice)
-        Log.d("SettingsActivity", "Saved voice: ${voice.displayName}")
+        Log.d("SettingsActivity", "Сохранён голос: ${voice.displayName}")
     }
 
     private fun showPicovoiceKeyRequiredDialog() {
         val dialog = AlertDialog.Builder(this)
-            .setTitle("Picovoice Key Required")
-            .setMessage("To enable wake word functionality, you need a Picovoice AccessKey. You can get a free key from the Picovoice Console. Note: The Picovoice dashboard might not be available on mobile browsers sometimes - you may need to use a desktop browser.")
-            .setPositiveButton("Get Key") { _, _ ->
+            .setTitle("Требуется ключ Picovoice")
+            .setMessage("Для включения функции ключевого слова вам нужен ключ доступа Picovoice. Вы можете получить бесплатный ключ в консоли Picovoice. Примечание: Панель управления Picovoice может быть недоступна в мобильных браузерах — возможно, потребуется использовать браузер на компьютере.")
+            .setPositiveButton("Получить ключ") { _, _ ->
                 // Try to open Picovoice console
                 val url = "https://console.picovoice.ai/login"
                 val intent = Intent(Intent.ACTION_VIEW)
@@ -303,7 +303,7 @@ class SettingsActivity : BaseNavigationActivity() {
                 try {
                     startActivity(intent)
                 } catch (e: Exception) {
-                    Toast.makeText(this, "Could not open link. No browser found or link unavailable on mobile. Please use a desktop browser.", Toast.LENGTH_LONG).show()
+                    Toast.makeText(this, "Не удалось открыть ссылку. Браузер не найден или ссылка недоступна на мобильном устройстве. Пожалуйста, используйте браузер на компьютере.", Toast.LENGTH_LONG).show()
                     Log.e("SettingsActivity", "Failed to open Picovoice link", e)
                 }
             }
@@ -337,7 +337,7 @@ class SettingsActivity : BaseNavigationActivity() {
                 try {
                     startActivity(intent)
                 } catch (e: Exception) {
-                    Toast.makeText(this, "Could not open link. No browser found.", Toast.LENGTH_LONG).show()
+                    Toast.makeText(this, "Не удалось открыть ссылку. Браузер не найден.", Toast.LENGTH_LONG).show()
                     Log.e("SettingsActivity", "Failed to open battery optimization link", e)
                 }
             }
@@ -358,11 +358,11 @@ class SettingsActivity : BaseNavigationActivity() {
     private fun showSignOutConfirmationDialog() {
         AlertDialog.Builder(this)
             .setTitle("Sign Out")
-            .setMessage("Are you sure you want to sign out? This will clear all your settings and data.")
-            .setPositiveButton("Sign Out") { _, _ ->
+            .setMessage("Вы уверены, что хотите выйти? Это очистит все ваши настройки и данные.")
+            .setPositiveButton("Выйти") { _, _ ->
                 signOut()
             }
-            .setNegativeButton("Cancel", null)
+            .setNegativeButton("Отмена", null)
             .show()
     }
 
